@@ -33,7 +33,7 @@ function App(){
   }
 
   return(
-    <div className="min-h-screen bg-gray-900">
+    <div className="min-h-screen bg-gray-950">
       <header className="text-center py-6 px-4">
         <h1 className="text-4xl font-bold text-white mb-4 tracking-wider drop-shadow-lg"> DRAGON BALL UTN</h1>
       </header>
